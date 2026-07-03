@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+data/
+runs/
+checkpoints/
+*.pt
+*.pth
+
+.vscode/
+.idea/
+.venv/
+*.egg-info/
